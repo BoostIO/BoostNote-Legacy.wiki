@@ -1,5 +1,12 @@
-The latest Todo list. To request a feature or improvement, please make a new issue! We'll add it to here after checked.
-We are glad if you pull request to us👏💯
+＊＊＊
+
+The latest Todo list. To request a feature or improvement, please make a new issue! 
+
+We'll add it to here after checked.
+
+**We are glad if you pull request to us👏💯**
+
+＊＊＊
 
 # UI
 ## General
@@ -68,8 +75,12 @@ We are glad if you pull request to us👏💯
   - [ ] as a HTML
   - [ ] as a Markdown file
 
+＊＊＊
+
 # Security
 - [ ] Encrypted storage
+
+＊＊＊
 
 # Integrations
 ## Cloud storage
