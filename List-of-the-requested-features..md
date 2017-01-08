@@ -6,8 +6,7 @@ We'll add it to here after checked.
 
 **We are glad if you pull request to us👏💯**
 
-We are also developing Boostnote Team.
->> http://boostnote.io/team/
+We are also developing Boostnote Team. http://boostnote.io/team/
 
 ＊＊＊
 
