@@ -65,7 +65,7 @@ We are also developing [Boostnote Team](http://boostnote.io/team/) .
 - [ ] Task list should append `- [ ]` instead of `-` when `Enter` pressed.
 - [x] ~~Depth control of List~~ #53
 - [ ] Spell checking #76
-- [x] ~~Image supporting~~ #80
+- [x] ~~Image supporting~~ #80 -- v0.8.3
 - [ ] Note link(Navigation between notes by a link) #41
 - [x] ~~Diagrams~~ #134
   - [x] ~~Flow chart~~
@@ -75,8 +75,8 @@ We are also developing [Boostnote Team](http://boostnote.io/team/) .
 - [ ] Export #133 #52 
   - [ ] as a PDF
   - [ ] as a HTML
-  - [x] ~~as a Markdown file~~
-  - [x] ~~as a Plain text~~
+  - [x] ~~as a Markdown file~~ -- v0.8.3
+  - [x] ~~as a Plain text~~ -- v0.8.3
 
 ＊＊＊
 
