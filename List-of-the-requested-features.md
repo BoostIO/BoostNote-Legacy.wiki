@@ -22,6 +22,7 @@ We are also developing [Boostnote Team](http://boostnote.io/team/) .
 - [ ] Searching note
 - [ ] Renew UI
   - [ ] Enhance search behaviour #85
+    - [ ] Search bar as filter #152
   - [ ] Remember window position and size #207
 - [ ] Wrong position when using multiple screens in Linux #88 #102
 
