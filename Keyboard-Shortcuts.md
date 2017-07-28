@@ -5,5 +5,5 @@
 |Ctrl + J|Move to note below|
 |Ctrl + S|Focus on search input|
 |Ctrl + Del|Delete the note|
-|Ctrl(Cmd) + Alt + L|Toggle main (customizable in `menu`)|
-|Ctrl(Cmd) + Alt + S|Toggle Finder popup(customizable in `menu`)|
+|Ctrl(Cmd) + Alt + L|Toggle main (customizable in `Preference`)|
+|Ctrl(Cmd) + Alt + S|Toggle Finder popup(customizable in `Preference`)|
