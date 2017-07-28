@@ -21,7 +21,7 @@
 **Integrations**
 * [[Evernote]]
 
-**Communication with us
+**Communication with us**
 * [Slack group](https://github.com/BoostIO/Boostnote#slack-group)
 * [Twitter](https://twitter.com/boostnoteapp)
 * [Facebook group](https://www.facebook.com/groups/boostnote/)
