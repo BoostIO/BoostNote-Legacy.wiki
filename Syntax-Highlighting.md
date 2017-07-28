@@ -1,3 +1,5 @@
+Currently Boostnote supports syntax highlighting for the following languages.
+
 - APL
 - ASN.1
 - Asterisk
