@@ -6,13 +6,16 @@ We are currently developing it and will release in September.
 ## 10hz at glance
 
 - Quick Sharing
+
 You can share Markdown / Snippet notes with team members instantly.
 
 - Made for Developers
+
 10hz is a tool that the developer made for the developer. There are plenty of features for developers.
 Customizable
 
 - 10hz is easy to customize. 
+
 Enjoy your own original 10hz!
 
 
