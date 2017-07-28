@@ -19,7 +19,7 @@
 
 
 **Integrations**
-* [Evernote]]
+* [[Evernote]]
 
 **Communication with us
 * [Slack group](https://github.com/BoostIO/Boostnote#slack-group)
