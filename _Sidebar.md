@@ -7,7 +7,7 @@
 * [[App Layout]]
 * [[Keyboard Shortcuts]]
 * [[Keymaps]]
-* [[Syntax Highlighting Supported Languages]]
+* [[Syntax Highlighting]]
 
 **Theme**
 * [[Color theme]]
