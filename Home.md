@@ -1,6 +1,6 @@
 # Boostnote Documentation
 
-![Boostnote icon](https://boostnote.io/assets/img/logo.png)
+![Boostnote icon](https://boostnote.io/assets/img/top.png)
 
 
 This is the official documentation for [Boostnote: The open source note-taking app for programmers](https://boostnote.io/). 
