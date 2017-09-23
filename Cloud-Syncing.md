@@ -1,3 +1,5 @@
-It's easy to enable cloud syncing --- open Storage tab in preferences, move your file to Dropbox or other cloud services.
+It's easy to sync via Dropbox, GoogleDrive or any file-based cloud services. Just put your storage to your folder for syncing.
 
-Boostnote supports any file-based cloud services, including Dropbox, Google Drive and others.
+![boostnote_googledrive_sync](https://user-images.githubusercontent.com/11307908/30769140-5d8e85fc-a04e-11e7-83c2-dcc2c200f949.gif)
+
+You can also include your existing storage by `Preferences` -> `Storages` -> `Add Storage` as well.
