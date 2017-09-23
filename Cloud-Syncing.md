@@ -5,4 +5,4 @@ It's easy to sync via Dropbox, GoogleDrive or any file-based cloud services. Jus
 You can also include your existing storage by `Preferences` -> `Storages` -> `Add Storage` as well.
 
 # note
-Real-time syncing is not yet to be implemented.
+Real-time syncing is not yet implemented.
