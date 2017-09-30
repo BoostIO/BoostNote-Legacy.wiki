@@ -24,6 +24,7 @@ CodeMirror.Vim.map('jj', '<Esc>', 'insert')
 
 ![image](https://user-images.githubusercontent.com/11307908/31042550-b8555adc-a5e5-11e7-9c42-6485eab82b5f.png)
 
+I'll implement an easier way in `Preferences`.
 
 # note
 There's no way to share yank and clipboard for now.
