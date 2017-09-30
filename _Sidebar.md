@@ -22,6 +22,7 @@
 * [[Diagram support]]
 * [[Vim mode]]
 * [[PDF export]]
+* [[Jump by headers in a note]]
 
 **Integrations**
 * [[Evernote]]
