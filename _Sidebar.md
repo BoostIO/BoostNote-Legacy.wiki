@@ -25,6 +25,7 @@
 * [[Evernote]]
 
 **Others**
+* [[Downgrade Boostnote]]
 * [[Uninstall Boostnote]]
 
 **Communication with us**
