@@ -22,6 +22,9 @@
 **Integrations**
 * [[Evernote]]
 
+**Others**
+* [[Uninstall Boostnote]]
+
 **Communication with us**
 * [Slack group](https://github.com/BoostIO/Boostnote#slack-group)
 * [Twitter](https://twitter.com/boostnoteapp)
