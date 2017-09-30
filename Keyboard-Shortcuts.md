@@ -1,6 +1,6 @@
 |Keys|Behaviour|
 |:--|:--|
-|Cmd + N|Create a new note|
+|Cmd(or Ctrl) + N|Create a new note|
 |Ctrl + E|Enter Editor mode|
 |Ctrl + J|Move to the note above|
 |Ctrl + K|Move to the note below|
