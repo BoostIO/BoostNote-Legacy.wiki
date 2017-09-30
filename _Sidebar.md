@@ -32,6 +32,7 @@
 **Others**
 * [[Downgrade Boostnote]]
 * [[Uninstall Boostnote]]
+* [[Disable event collector]]
 
 **Communication with us**
 * [Slack group](https://github.com/BoostIO/Boostnote#slack-group)
