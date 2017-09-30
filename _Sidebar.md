@@ -20,6 +20,7 @@
 
 **Usage**
 * [[Diagram support]]
+* [[Vim mode]]
 
 **Integrations**
 * [[Evernote]]
