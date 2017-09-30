@@ -21,6 +21,7 @@
 **Usage**
 * [[Diagram support]]
 * [[Vim mode]]
+* [[PDF export]]
 
 **Integrations**
 * [[Evernote]]
