@@ -24,6 +24,7 @@
 * [[emacs mode]]
 * [[PDF export]]
 * [[Jump by headers in a note]]
+* [[Import .md .txt]]
 
 **Integrations**
 * [[Evernote]]
