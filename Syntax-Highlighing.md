@@ -1,4 +1,5 @@
-Currently Boostnote supports syntax highlighting for the following languages.
+Currently, Boostnote supports syntax highlightings for the following languages.
+ref: https://codemirror.net/mode/
 
 - APL
 - ASN.1
