@@ -18,6 +18,8 @@
 * [[Cloud Syncing]]
 * [[Team Collaboration]]
 
+**Usage**
+* [[Diagram support]]
 
 **Integrations**
 * [[Evernote]]
