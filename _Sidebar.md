@@ -21,7 +21,7 @@
 **Usage**
 * [[Diagram support]]
 * [[Vim mode]]
-* [[emacs mode]]
+* [[Emacs mode]]
 * [[PDF export]]
 * [[Jump by a header in a note]]
 * [[Import .md .txt]]
