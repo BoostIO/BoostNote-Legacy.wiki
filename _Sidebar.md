@@ -4,7 +4,7 @@
 * English: [[Getting Started]]
 
 **UI**
-* [[App Layout]]
+* [[App Layout Overview]]
 * [[Keyboard Shortcuts]]
 * [[Keymaps in Editor mode]]
 * [[Syntax Highlighting]]
