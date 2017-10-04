@@ -23,7 +23,7 @@
 * [[Vim mode]]
 * [[emacs mode]]
 * [[PDF export]]
-* [[Jump by headers in a note]]
+* [[Jump by a header in a note]]
 * [[Import .md .txt]]
 
 **Integrations**
