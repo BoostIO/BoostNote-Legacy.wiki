@@ -6,7 +6,7 @@
 **UI**
 * [[App Layout]]
 * [[Keyboard Shortcuts]]
-* [[Keymaps]]
+* [[Keymaps in Editor mode]]
 * [[Syntax Highlighting]]
 
 **Theme**
