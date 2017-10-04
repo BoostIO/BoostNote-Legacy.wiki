@@ -20,6 +20,7 @@
 
 **Usage**
 * [[Diagram support]]
+* [[TeX support]]
 * [[Vim mode]]
 * [[Emacs mode]]
 * [[PDF export]]
