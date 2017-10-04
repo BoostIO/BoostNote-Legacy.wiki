@@ -33,6 +33,8 @@
 **For developers**
 * [[Data format]]
 * [[Tests]]
+* [[localStorage]]
+* [[Built files]]
 
 **Others**
 * [[Downgrade Boostnote]]
