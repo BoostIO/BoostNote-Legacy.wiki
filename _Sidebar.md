@@ -24,8 +24,8 @@
 * [[Vim mode]]
 * [[Emacs mode]]
 * [[PDF export]]
-* [[Jump by a header in a note]]
 * [[Import .md .txt]]
+* [[Jump by a header in a note]]
 
 **Integrations**
 * [[Evernote]]
