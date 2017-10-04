@@ -10,7 +10,7 @@
 * [[Syntax Highlighting]]
 
 **Theme**
-* [[Color theme]]
+* [[Light theme and Dark theme]]
 * [[Codeblock theme]]
 * [[Editor theme]]
 
