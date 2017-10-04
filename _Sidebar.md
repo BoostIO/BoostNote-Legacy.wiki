@@ -32,6 +32,7 @@
 
 **For developers**
 * [[Data format]]
+* [[Tests]]
 
 **Others**
 * [[Downgrade Boostnote]]
