@@ -37,6 +37,7 @@
 * [[Built files]]
 
 **Others**
+* [[When your notes are disappeared?]]
 * [[Downgrade Boostnote]]
 * [[Uninstall Boostnote]]
 * [[Disable event collector]]
