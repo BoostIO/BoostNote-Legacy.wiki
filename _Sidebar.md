@@ -35,6 +35,7 @@
 * [[Tests]]
 * [[localStorage]]
 * [[Built files]]
+* [[How Boostnot is deployed]]
 
 **Others**
 * [[When your notes are disappeared?]]
