@@ -2,6 +2,7 @@
 |:--|:--|
 |Cmd(or Ctrl) + N|Create a new note|
 |Ctrl + E|Enter Editor mode|
+|Ctrl + W|Exit Editor mode|
 |Ctrl + J|Move to the note below|
 |Ctrl + K|Move to the note above|
 |Ctrl + S|Focus on search input|
