@@ -1,4 +1,33 @@
-You can use `flowchart` or `Sequence` as a diagram describing tool.
+You can use `plantuml`, `flowchart` or `Sequence` as a diagram describing tool.
+
+# plantuml
+![image](https://user-images.githubusercontent.com/11307908/32479145-c9af2eda-c3cb-11e7-92f7-c7cda53f8e36.png)
+
+```
+@startuml
+actor actor
+agent agent
+artifact artifact
+boundary boundary
+card card
+cloud cloud
+component component
+control control
+database database
+entity entity
+file file
+folder folder
+frame frame
+interface  interface
+node node
+package package
+queue queue
+stack stack
+rectangle rectangle
+storage storage
+usecase usecase
+@enduml
+```
 
 # flowchart
 ![image](https://user-images.githubusercontent.com/11307908/29246519-2d7f2032-8038-11e7-97e3-187d8aad18c4.png)
