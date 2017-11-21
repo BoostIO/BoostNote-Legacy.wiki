@@ -16,6 +16,7 @@
 
 **Syncing & Collaboration**
 * [[Cloud Syncing]]
+* [[Sync Data Across Desktop and Mobile apps]]
 * [[Team Collaboration]]
 
 **Usage**
