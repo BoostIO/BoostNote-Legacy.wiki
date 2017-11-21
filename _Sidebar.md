@@ -15,7 +15,7 @@
 * [[Editor theme]]
 
 **Syncing & Collaboration**
-* [[Cloud Syncing]]
+* [[Cloud Syncing and Backup]]
 * [[Sync Data Across Desktop and Mobile apps]]
 * [[Team Collaboration]]
 
