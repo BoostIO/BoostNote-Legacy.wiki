@@ -1,8 +1,14 @@
-# Boostnote Documentation
+# Boostnote Docs
 
 ![Boostnote icon](https://boostnote.io/assets/img/top.png)
 
 
 This is the official documentation for [Boostnote: The open source note-taking app for programmers](https://boostnote.io/). 
 
-Boostnote is a notebook built for programmers. It lets you easily write Markdown and snippet, can use offline, no need registration, and quick search and copy the content of note via Finder popup.
+## Community
+
+- [Reddit](https://www.reddit.com/r/Boostnote/)
+- [Twitter](https://twitter.com/boostnoteapp)
+- [Facebook Group](https://www.facebook.com/groups/boostnote/)
+- [Slack](https://github.com/BoostIO/Boostnote#slack-group)
+- [Crowdfunding](https://opencollective.com/boostnoteio)
