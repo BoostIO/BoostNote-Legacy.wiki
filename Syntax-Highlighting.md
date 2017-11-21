@@ -1,4 +1,4 @@
-# Article
+### Article
 https://medium.com/boostnote/how-to-set-syntax-highlight-in-snippet-note-1cf3f6eb7fe4
 
 Currently, Boostnote supports syntax highlightings for the following languages.
