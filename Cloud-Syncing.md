@@ -4,5 +4,5 @@ It's easy to sync via Dropbox, GoogleDrive or any file-based cloud services. Jus
 
 You can also include your existing storage by `Preferences` -> `Storages` -> `Add Storage` as well.
 
-# note
-Real-time syncing is not implemented yet.
+# Article
+https://medium.com/boostnote/cloud-syncing-backups-5b138f30e1dc
