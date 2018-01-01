@@ -34,7 +34,6 @@ ref: https://codemirror.net/mode/
 - EBNF
 - ECL
 - Eiffel
-- Elixir
 - Elm
 - Erlang
 - Factor
