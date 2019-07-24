@@ -7,8 +7,8 @@
 | level 2               |                       | Majorly damaged: App is barely usuable, since major features are not working.           | For example: [#3018](https://github.com/BoostIO/Boostnote/issues/3018)             |
 | level 3               | level 2               | Completely damaged: App is entirely unusable.                                           | For example: [#3100](https://github.com/BoostIO/Boostnote/issues/3100)             |
 | discussion            | discussion            | Issue concerns a discussion.                                                            |                                |
-| funded on IssueHunt   | Funded on IssueHunt   | Issue has received funding that will be rewarded to the contributor solving this issue. | Capitals and removed duplicate |
-| rewarded on IssueHunt | Rewarded on IssueHunt | Issue has been resolved and a contributor has been rewarded.                            | Capitals                       |
+| funded on issuehunt   | Funded on IssueHunt   | Issue has received funding that will be rewarded to the contributor solving this issue. | Capitals and removed duplicate |
+| rewarded on issuehunt | Rewarded on IssueHunt | Issue has been resolved and a contributor has been rewarded.                            | Capitals                       |
 | duplicate             | duplicate             | Issue is a duplicate.                                                                   |                                |
 | feature request       | feature request       | Issue is a new feature request.                                                         |                                |
 | improvement request   | improvement request   | Issue concerns an existing feature that needs improvement.                              |                                |
