@@ -29,7 +29,7 @@
 | awaiting review    |                  | Pull request is awaiting a review.                        | Allows reviewers to easily find PRs |
 | help wanted        | help wanted      | Pull request/issue requires extra help from the community. Check these out if you're new! | Description should help newer people | 
 | needs extra review | Need more review | Pull request requires review from an additional reviewer. |                                     |
-| under review       | in progress?     | Pull request is currently under review.                   | Clearer wording                     |
+| under review       | in review     | Pull request is currently under review.                   | Clearer wording                     |
 
 ***
 
