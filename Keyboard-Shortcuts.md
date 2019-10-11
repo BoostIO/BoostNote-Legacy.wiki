@@ -10,6 +10,7 @@
 |<kbd>Ctrl</kbd> + <kbd>Del</kbd>|Delete the note|
 |<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>L</kbd>|Toggle main (customizable in `Preferences`)|
 |<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd>|Toggle Finder popup(customizable in `Preferences`)|
+|<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd>|Sort selected lines|
 
 # <kbd>Ctrl</kbd>(or <kbd>Cmd</kbd>) + <kbd>N</kbd>
 It opens a note creation modal.
