@@ -9,9 +9,9 @@
 |<kbd>Ctrl</kbd> + <kbd>B</kbd>|Hide/show sidebar and note bar|
 |<kbd>Ctrl</kbd> + <kbd>Del</kbd>|Delete the note|
 |<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>L</kbd>|Toggle main (customizable in `Preferences`)|
-|<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd>|Toggle Finder popup(customizable in `Preferences`)|
+|<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd>|Toggle Finder popup (customizable)|
 |<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd>|Sort selected lines|
-|<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd>|Prettify Markdown note|
+|<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd>|Prettify Markdown note (customizable)|
 
 # <kbd>Ctrl</kbd>(or <kbd>Cmd</kbd>) + <kbd>N</kbd>
 It opens a note creation modal.
