@@ -3,15 +3,20 @@
 |<kbd>Ctrl</kbd>(or <kbd>Cmd</kbd>) + <kbd>N</kbd>|Create a new note|
 |<kbd>Ctrl</kbd> + <kbd>E</kbd>|Enter Editor mode|
 |<kbd>Ctrl</kbd> + <kbd>W</kbd>|Exit Editor mode|
+|<kbd>Ctrl</kbd> + <kbd>M</kbd>|Toggle Editor mode (customizable in `Preferences`)|
 |<kbd>Ctrl</kbd> + <kbd>J</kbd>|Move to the note below|
 |<kbd>Ctrl</kbd> + <kbd>K</kbd>|Move to the note above|
 |<kbd>Ctrl</kbd> + <kbd>S</kbd>|Focus on search input|
+|<kbd>Ctrl</kbd> + <kbd>/</kbd>|Insert current date (customizable)|
+|<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>/</kbd>|Insert current date and time (customizable)|
 |<kbd>Ctrl</kbd> + <kbd>B</kbd>|Hide/show sidebar and note bar|
 |<kbd>Ctrl</kbd> + <kbd>Del</kbd>|Delete the note|
-|<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>L</kbd>|Toggle main (customizable in `Preferences`)|
+|<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>L</kbd>|Toggle main (customizable)|
 |<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd>|Toggle Finder popup (customizable)|
 |<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd>|Sort selected lines|
 |<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd>|Prettify Markdown note (customizable)|
+|<kbd>Alt</kbd>|Show/Hide menu bar (customizable)|
+|<kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>E</kbd>|Show/Hide Boostnote (customizable)|
 
 # <kbd>Ctrl</kbd>(or <kbd>Cmd</kbd>) + <kbd>N</kbd>
 It opens a note creation modal.
