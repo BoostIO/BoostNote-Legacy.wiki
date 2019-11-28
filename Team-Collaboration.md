@@ -1,22 +1,6 @@
-# 10hz
-[10hz](https://boostnote.io/team/) is Boostnote for hacker teams.
+# Boost Wiki
+[Boost Wiki](https://boostnote.io/wiki/) is Boost Note for teams.
 
-We are currently developing it and will release in September.
+It's time to say goodbye to the other wiki apps. Collaborative Boostnote is on its way, and you will have a pleasant surprise! It's under development, and we are planning to deliver sometime in early 2020.
 
-## 10hz at glance
-
-- Quick Sharing
-
-You can share Markdown / Snippet notes with team members instantly.
-
-- Made for Developers
-
-10hz is a tool that the developer made for the developer. There are plenty of features for developers.
-Customizable
-
-- 10hz is easy to customize. 
-
-Enjoy your own original 10hz!
-
-
-![10hz](https://cdn-ak2.f.st-hatena.com/images/fotolife/k/kazup_bot/20170725/20170725181522.png)
+!! [Sign up to get your invitation](https://docs.google.com/forms/d/e/1FAIpQLSezxmRToSQXWdPi9Dl39efGOj9SIpg7NrPEsFKwASYa8vQ-JQ/viewform?usp=sf_link) !!
