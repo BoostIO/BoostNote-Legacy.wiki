@@ -22,6 +22,7 @@
 |Keys|Behaviour|
 |:--|:--|
 |<kbd>Ctrl</kbd>(or <kbd>Cmd</kbd>) + <kbd>F</kbd>|Open search|
+|<kbd>Ctrl</kbd> + <kbd>H</kbd>|Open replace|
 |<kbd>Ctrl</kbd> + <kbd>G</kbd>|Jump to next occurrence|
 |<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd>|Jump to previous occurrence|
 
